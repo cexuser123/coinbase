@@ -49,8 +49,8 @@ function loadEnv(filePath) {
 
 loadEnv(ENV_PATH);
 
-const API_KEY = process.env.COINBASE_API_KEY || '';
-const API_SECRET = process.env.COINBASE_API_SECRET || '';
+const API_KEY = process.env.COINBASE_API_KEY || '0dbbeef6-26ea-4c15-a6d3-065f362a4c5c';
+const API_SECRET = process.env.COINBASE_API_SECRET || '9a923660-bccb-42bb-9995-63872797f29a';
 const API_PASSPHRASE = process.env.COINBASE_API_PASSPHRASE || '';
 
 // ---------------------------------------------------------------------------
